@@ -1,0 +1,16 @@
+# Logs
+*.log
+firebase-debug.log*
+firestore-debug.log*
+ui-debug.log*
+
+# Firebase cache & emulator data
+.firebase/
+
+# Runtime secrets — never commit these
+.env
+.env.*
+*.local
+
+# Node
+node_modules/

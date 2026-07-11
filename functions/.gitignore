@@ -1,0 +1,12 @@
+# Compiled JavaScript
+lib/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Local secrets for the emulator
+.env
+.env.*
+*.local
+.secret.local
